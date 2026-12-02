@@ -4,5 +4,10 @@
     "**/bower_components": true,
     "**/.sf": true,
     "**/.sfdx": true
+<<<<<<< HEAD
   }
+=======
+  },
+  "xml.preferences.showSchemaDocumentationType": "none"
+>>>>>>> origin/main
 }
